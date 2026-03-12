@@ -1,0 +1,4 @@
+Number of pasteurized cheeses: 800
+Number of raw cheeses: 115
+Number of organic cheeses with moisture > 41%: 49
+Most common milk type: Cow
